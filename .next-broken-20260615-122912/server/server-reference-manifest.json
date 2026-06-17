@@ -1,0 +1,60 @@
+{
+  "node": {
+    "007f3e2aa294ba6d5ab998ae2850756f1622ba4923": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/projects/new/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/projects/new/page": "rsc"
+      },
+      "filename": "app/auth/actions.ts",
+      "exportedName": "signOut"
+    },
+    "402277bbfad908bea036c5c7c35353426052584f55": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/projects/new/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/projects/new/page": "rsc"
+      },
+      "filename": "app/auth/actions.ts",
+      "exportedName": "signIn"
+    },
+    "40b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        },
+        "app/projects/new/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Ftobiaskostl%2F.openclaw%2Fworkspace%2Fweddingflow-ai%2Fapp%2Fauth%2Factions.ts%22%2C%5B%7B%22id%22%3A%22007f3e2aa294ba6d5ab998ae2850756f1622ba4923%22%2C%22exportedName%22%3A%22signOut%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%22402277bbfad908bea036c5c7c35353426052584f55%22%2C%22exportedName%22%3A%22signIn%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240b81fff6a06baa20ae31f1dcc1b954ae1994ebf5b%22%2C%22exportedName%22%3A%22signUp%22%2C%22filename%22%3A%22app%2Fauth%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/projects/new/page": "rsc"
+      },
+      "filename": "app/auth/actions.ts",
+      "exportedName": "signUp"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "IFDeDQn88GCrT+q05KReBC1hiOrjZBHXlRVkfVfleHM="
+}
